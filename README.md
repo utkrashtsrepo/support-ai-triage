@@ -20,7 +20,7 @@
 
 ---
 
-## 🖥️ Product Preview
+## Product Preview
 
 Support Triage AI is an AI-assisted triage companion designed for Tier 1 customer support teams.
 
@@ -36,7 +36,7 @@ It analyzes incoming customer complaints, identifies intent, predicts urgency, d
 
 ---
 
-## 💡 1. The Problem
+## 1. The Problem
 
 Customer support agents often spend more time understanding tickets than actually resolving them.
 
@@ -69,21 +69,21 @@ Build an AI copilot that assists agents with the initial ticket triage process w
 
 ## ⚡ 2. Key Features
 
-### 🧠 Intelligent Ticket Understanding
+### Intelligent Ticket Understanding
 
 - Converts lengthy customer complaints into concise operational summaries.
 - Identifies primary intent and relevant ticket category.
 - Predicts ticket priority and customer sentiment.
 - Handles ambiguous and multi-intent complaints.
 
-### 🎯 Confidence-Aware Classification
+### Confidence-Aware Classification
 
 - Assigns confidence scores to AI predictions.
 - Displays High, Medium, and Low confidence levels.
 - Flags predictions below the configured 0.65 threshold.
 - Routes uncertain cases to human review.
 
-### 🔍 Missing Information Detection
+### Missing Information Detection
 
 Proactively identifies important troubleshooting details that customers haven't provided.
 
@@ -93,7 +93,7 @@ Examples:
 - Missing screenshots or error logs.
 - Incomplete account information.
 
-### 🤝 Human-in-the-Loop (HITL)
+### Human-in-the-Loop (HITL)
 
 AI recommendations are never treated as final decisions.
 
@@ -104,11 +104,11 @@ Agents can:
 - Override incorrect categories.
 - Send ambiguous tickets for manual review.
 
-### ✉️ AI-Assisted Reply Generation
+### AI-Assisted Reply Generation
 
 Generates contextual response suggestions based on the identified issue and missing information.
 
-### 🔄 Dual Execution Modes
+### Dual Execution Modes
 
 | Mode | Description |
 |---|---|
@@ -117,7 +117,7 @@ Generates contextual response suggestions based on the identified issue and miss
 
 ---
 
-## 🔄 3. End-to-End Product Workflow
+## 3. End-to-End Product Workflow
 
 The following diagram illustrates how a customer support ticket moves through the entire system, from submission to final agent-approved triage.
 
@@ -169,7 +169,7 @@ flowchart TD
 
 ---
 
-## 🏗️ 4. System Architecture
+## 4. System Architecture
 
 The application follows a lightweight architecture consisting of a frontend dashboard, backend API proxy, AI orchestration layer, and prediction processing logic.
 
@@ -228,7 +228,7 @@ The AI engine handles the core intelligence of the application.
 
 ---
 
-## 🛡️ 5. Human-in-the-Loop Decision System
+## 5. Human-in-the-Loop Decision System
 
 One of the most important design decisions in this project is ensuring that AI does not make unverified decisions on behalf of support agents.
 
@@ -276,7 +276,7 @@ flowchart TD
 
 ---
 
-## 🧪 6. Prompt Engineering & Evaluation
+## 6. Prompt Engineering & Evaluation
 
 The system uses an iterative prompt engineering approach to improve classification quality and safety.
 
@@ -350,7 +350,7 @@ For the detailed methodology, failure analysis and prompt comparisons, see [EVAL
 
 ---
 
-## 🛠️ 7. Tech Stack
+## 7. Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -366,7 +366,7 @@ For the detailed methodology, failure analysis and prompt comparisons, see [EVAL
 
 ---
 
-## 📁 8. Project Structure
+## 8. Project Structure
 
 ```text
 support-ai-triage/
@@ -403,7 +403,7 @@ support-ai-triage/
 
 ---
 
-## 🚀 9. Getting Started
+## 9. Getting Started
 
 ### Prerequisites
 
@@ -449,7 +449,7 @@ http://localhost:8080
 
 ---
 
-## 📚 10. Product & Engineering Documentation
+## 10. Product & Engineering Documentation
 
 This project was developed with a product-first approach, covering the complete journey from problem discovery to implementation and evaluation.
 
@@ -463,7 +463,7 @@ This project was developed with a product-first approach, covering the complete 
 
 ---
 
-## 🎯 11. What This Project Demonstrates
+## 11. What This Project Demonstrates
 
 This project brings together multiple disciplines involved in building real-world AI products.
 
@@ -479,7 +479,7 @@ The larger objective is to build AI products that are not just intelligent, but 
 
 ---
 
-## 🔮 12. Future Scope
+## 12. Future Scope
 
 The current MVP establishes the foundation for a more comprehensive AI-assisted customer support system.
 
@@ -494,7 +494,7 @@ Potential improvements include:
 
 ---
 
-## 📄 13. License
+## 13. License
 
 Released under the MIT License for demonstration and portfolio purposes.
 
